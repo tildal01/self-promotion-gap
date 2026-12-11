@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do Women Sell Themselves Short? | The Gender Gap in Self-Promotion</title>
+<style>
+  :root {
+    --ink: #1d2433;
+    --muted: #5b6475;
+    --line: #e3e6ec;
+    --bg: #fbfaf7;
+    --card: #ffffff;
+    --accent: #2f5d8a;
+    --accent-soft: #eaf1f8;
+    --tip: #f3f7ef;
+    --tip-line: #6b8f4e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 Georgia, "Times New Roman", serif;
+  }
+  header {
+    background: var(--accent);
+    color: #fff;
+    padding: 56px 20px 96px;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+  header .wrap { padding: 0; }
+  .kicker {
+    font: 600 13px/1.4 system-ui, sans-serif;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    opacity: .8;
+    margin: 0 0 10px;
+  }
+  h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 14px; }
+  header p.sub { margin: 0; font-size: 18px; opacity: .92; }
+  header a { color: #fff; }
+  main { padding: 40px 0 60px; }
+  h2 {
+    font-size: 26px;
+    line-height: 1.25;
+    margin: 52px 0 12px;
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+  }
+  .summary {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--accent);
+    border-radius: 8px;
+    padding: 24px 28px;
+    margin-top: -56px;
+    box-shadow: 0 6px 24px rgba(20, 30, 50, .08);
+  }
+  .summary h2 { border: 0; margin: 0 0 12px; padding: 0; font-size: 22px; }
+  .summary dl { margin: 0; display: grid; grid-template-columns: 130px 1fr; gap: 10px 16px; }
+  .summary dt { font: 700 14px/1.6 system-ui, sans-serif; color: var(--accent); padding-top: 2px; }
+  .summary dd { margin: 0; }
+  @media (max-width: 560px) {
+    .summary dl { grid-template-columns: 1fr; gap: 2px; }
+    .summary dd { margin-bottom: 10px; }
+  }
+  .big-number {
+    display: flex; gap: 16px; flex-wrap: wrap; margin: 20px 0 8px;
+  }
+  .big-number div {
+    flex: 1 1 180px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px 18px;
+  }
+  .big-number strong { display: block; font-size: 30px; color: var(--accent); line-height: 1.2; }
+  .big-number span { font: 14px/1.4 system-ui, sans-serif; color: var(--muted); }
+  .embed {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    margin: 20px 0 8px;
+    overflow: hidden;
+  }
+  .embed iframe { display: block; width: 100%; height: 560px; border: 0; }
+  .caption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin: 6px 0 0; }
+  details {
+    background: var(--tip);
+    border: 1px solid #dfe8d6;
+    border-left: 4px solid var(--tip-line);
+    border-radius: 6px;
+    padding: 10px 16px;
+    margin: 10px 0 26px;
+  }
+  summary { cursor: pointer; font: 600 15px/1.5 system-ui, sans-serif; color: var(--tip-line); }
+  .q { margin: 22px 0 6px; }
+  .level {
+    font: 700 12px/1 system-ui, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    padding: 4px 8px;
+    border-radius: 4px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    margin-right: 8px;
+    vertical-align: 2px;
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 24px 0 40px;
+    font: 14px/1.6 system-ui, sans-serif;
+    color: var(--muted);
+  }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="kicker">Empirical Methods · Replication project</p>
+    <h1>Do Women Sell Themselves Short?</h1>
+    <p class="sub">An interactive look at Exley &amp; Kessler (2022), <em>The Gender Gap in Self-Promotion</em>, Quarterly Journal of Economics</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="summary" aria-label="Summary of the study">
+    <h2>The study in a nutshell</h2>
+    <dl>
+      <dt>Why it matters</dt>
+      <dd>How people describe their own abilities shapes who gets hired, paid more and promoted, especially when those decisions are subjective.</dd>
+      <dt>The question</dt>
+      <dd>Do women rate their own performance lower than men who did equally well?</dd>
+      <dt>How</dt>
+      <dd>Almost 4,000 online participants took the same math and science test and then rated how well they thought they had done. Some knew an employer might see their answers; others answered in private.</dd>
+      <dt>The answer</dt>
+      <dd>Yes. Women rated themselves about 13 points lower (on a 0–100 scale) than men with the same score. The gap shrinks but does not disappear when people learn their real score, and it shows up even when there is nothing to gain from bragging.</dd>
+      <dt>But</dt>
+      <dd>Gender is not randomly assigned, so we can show that the gap exists, but not exactly why.</dd>
+    </dl>
+  </section>
+
+  <h2>Why does self-promotion matter?</h2>
+  <p>Job interviews, performance reviews and salary negotiations all ask people to describe how good they are. When the person deciding cannot measure ability directly, these self-descriptions matter. If two people are equally skilled but one describes themselves more modestly, that person may end up with a worse job or a lower salary, even though nothing about their actual ability is different.</p>
+
+  <h2>What did the researchers do?</h2>
+  <p>Participants answered 20 math and science questions. Afterwards, they said how many they thought they got right and how strongly they agreed with statements such as “I performed well on the test” on a scale from 0 to 100.</p>
+  <p>The key trick is the comparison: because everyone took the same test, the researchers can compare women and men <strong>who got exactly the same number of answers right</strong>. Any remaining difference in how they rate themselves cannot be explained by actual performance. Participants were also randomly told either that an employer might see their answers (and use them for hiring and pay) or that their answers would stay private.</p>
+  <p>For our replication, we used the authors’ public data and re-ran their analysis ourselves. Our numbers match the published ones.</p>
+
+  <h2>Same score, different self-image</h2>
+  <div class="big-number">
+    <div><strong>9.9 vs 9.3</strong><span>questions actually answered correctly (women vs men)</span></div>
+    <div><strong>8.8 vs 11.1</strong><span>questions they <em>believed</em> they got right (women vs men)</span></div>
+  </div>
+  <p>On average, women actually did slightly better on the test than men. Yet women believed they had done worse than they really had, while men believed they had done better. The chart below lets you explore this gap yourself.</p>
+  <div class="embed">
+    <iframe src="chart.html" title="Interactive chart"></iframe>
+  </div>
+  <p class="caption">Use the controls in the chart to change what is shown.</p>
+
+  <h2>How big is the gap, and does it go away?</h2>
+  <p>Each number in the table is the difference between how women and men rate themselves, <strong>comparing people with the same test score</strong>. A value of −12.7 means women rated their performance 12.7 points lower than men who did equally well. Switch between the versions to see whether the gap survives when people learn their real score, when nobody else sees their answer, or when we account for more differences between participants.</p>
+  <div class="embed">
+    <iframe src="table.html" title="Interactive results table"></iframe>
+  </div>
+  <p class="caption">Numbers from our replication of Exley &amp; Kessler (2022). Points on a 0–100 scale.</p>
+
+  <h2>Can we trust the result?</h2>
+  <p>The gap is remarkably stable. It barely changes when we take into account age, education and political views, and it is still there in private, when there is nothing to gain from bragging. After people learn their true score, it shrinks from about 13 to about 7 points but does not vanish.</p>
+  <p>Still, we should be careful about the word “cause”. The experiment randomly decided <em>who</em> saw the employer framing, but nobody was randomly assigned to be a woman or a man. Women and men with the same score may still differ in other ways, for example in prior experience with math or in how they read a rating scale. We can therefore be confident that the gap exists, but less certain about exactly where it comes from. Interestingly, the researchers find no clear gap on a verbal test, which suggests that the type of task matters too.</p>
+
+  <h2>Test yourself</h2>
+  <p>Three exam-style questions, from easy to hard.</p>
+
+  <p class="q"><span class="level">Easy</span>Question 1 goes here.</p>
+  <details><summary>Show answer</summary><p>Answer goes here.</p></details>
+
+  <p class="q"><span class="level">Medium</span>Question 2 goes here.</p>
+  <details><summary>Show answer</summary><p>Answer goes here.</p></details>
+
+  <p class="q"><span class="level">Hard</span>Question 3 goes here.</p>
+  <details><summary>Show answer</summary><p>Answer goes here.</p></details>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    Based on Exley, C. L. &amp; Kessler, J. B. (2022). The Gender Gap in Self-Promotion. <em>Quarterly Journal of Economics</em>, 137(3).
+    <a href="https://academic.oup.com/qje/article/137/3/1345/6513425">Paper</a> ·
+    <a href="https://doi.org/10.7910/DVN/YSWKHY">Data</a>
+  </div>
+</footer>
+
+</body>
+</html>
