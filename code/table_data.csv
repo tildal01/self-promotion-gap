@@ -1,0 +1,85 @@
+"group","spec","sample","known","key","est","se","p","N"
+"Main result","Employer may see answer","Adults, wave 1","No","perf_",-12.685,2.959,1.81e-05,302
+"Main result","Employer may see answer","Adults, wave 1","No","apply_",-15.312,3.464,9.84e-06,302
+"Main result","Employer may see answer","Adults, wave 1","No","succeed_",-15.091,3.465,1.33e-05,302
+"Main result","All studies combined","Adults, all studies","No","perf_",-13.829,1.134,3.24e-34,2094
+"Main result","All studies combined","Adults, all studies","No","apply_",-17.282,1.312,1.33e-39,2094
+"Main result","All studies combined","Adults, all studies","No","succeed_",-16.121,1.325,4.42e-34,2094
+"Main result","Employer may see answer","Adults, wave 1","Yes","perf_",-7.007,2.897,0.0156,302
+"Main result","Employer may see answer","Adults, wave 1","Yes","apply_",-10.726,3.396,0.00158,302
+"Main result","Employer may see answer","Adults, wave 1","Yes","succeed_",-11.73,3.304,0.000385,302
+"Main result","All studies combined","Adults, all studies","Yes","perf_",-9.833,0.937,8.85e-26,2990
+"Main result","All studies combined","Adults, all studies","Yes","apply_",-15.122,1.078,1.16e-44,2990
+"Main result","All studies combined","Adults, all studies","Yes","succeed_",-15.594,1.067,2.45e-48,2990
+"Private vs. employer","Answer stays private","Adults, wave 1","No","perf_",-13.456,2.928,4.32e-06,304
+"Private vs. employer","Answer stays private","Adults, wave 1","No","apply_",-17.571,3.511,5.59e-07,304
+"Private vs. employer","Answer stays private","Adults, wave 1","No","succeed_",-16.462,3.613,5.2e-06,304
+"Private vs. employer","Answer stays private","Adults, wave 1","Yes","perf_",-8.007,2.877,0.00538,304
+"Private vs. employer","Answer stays private","Adults, wave 1","Yes","apply_",-13.254,3.534,0.000176,304
+"Private vs. employer","Answer stays private","Adults, wave 1","Yes","succeed_",-13.149,3.528,0.000194,304
+"Private vs. employer","Change in gap: employer vs. private (ours)","Adults, wave 1","No","perf_",1.665,4.044,0.681,606
+"Private vs. employer","Change in gap: employer vs. private (ours)","Adults, wave 1","No","apply_",2.302,4.773,0.63,606
+"Private vs. employer","Change in gap: employer vs. private (ours)","Adults, wave 1","No","succeed_",1.074,4.839,0.824,606
+"More controls","Not comparing equal scores","Adults, all studies","No","perf_",-15.758,1.14,1.75e-43,2094
+"More controls","Not comparing equal scores","Adults, all studies","No","apply_",-19.247,1.305,3e-49,2094
+"More controls","Not comparing equal scores","Adults, all studies","No","succeed_",-18.066,1.321,1.41e-42,2094
+"More controls","+ age, education, politics","Adults, all studies","No","perf_",-12.698,1.092,2.99e-31,2092
+"More controls","+ age, education, politics","Adults, all studies","No","apply_",-15.955,1.284,1.8e-35,2092
+"More controls","+ age, education, politics","Adults, all studies","No","succeed_",-14.824,1.291,1.58e-30,2092
+"More controls","+ study version (ours)","Adults, all studies","No","perf_",-13.591,1.132,3.36e-33,2094
+"More controls","+ study version (ours)","Adults, all studies","No","apply_",-16.913,1.31,3.76e-38,2094
+"More controls","+ study version (ours)","Adults, all studies","No","succeed_",-15.908,1.32,1.81e-33,2094
+"More controls","+ believed score (bad control)","Adults, all studies","No","perf_",-5.067,0.867,5.17e-09,2094
+"More controls","+ believed score (bad control)","Adults, all studies","No","apply_",-8.853,1.15,1.4e-14,2094
+"More controls","+ believed score (bad control)","Adults, all studies","No","succeed_",-7.546,1.132,2.6e-11,2094
+"More controls","Without low scorers (<6)","Adults, all studies","No","perf_",-13.496,1.181,3.08e-30,1771
+"More controls","Without low scorers (<6)","Adults, all studies","No","apply_",-17.379,1.398,1.84e-35,1771
+"More controls","Without low scorers (<6)","Adults, all studies","No","succeed_",-16.375,1.407,2.55e-31,1771
+"Other tasks and ages","Verbal test","Adults, wave 5","No","perf_",1.15,2.403,0.632,305
+"Other tasks and ages","Verbal test","Adults, wave 5","No","apply_",1.994,3.193,0.532,305
+"Other tasks and ages","Verbal test","Adults, wave 5","No","succeed_",-0.36,3.018,0.905,305
+"Other tasks and ages","Math test","Pupils, grade 6","No","perf_",-10.519,1.258,6.34e-17,1521
+"Other tasks and ages","Math test","Pupils, grade 6","No","apply_",-6.82,1.605,2.15e-05,1521
+"Other tasks and ages","Math test","Pupils, grade 6","No","succeed_",-9.419,1.523,6.18e-10,1521
+"Other tasks and ages","Math test","Pupils, grade 7","No","perf_",-11.806,1.038,5.71e-30,2208
+"Other tasks and ages","Math test","Pupils, grade 7","No","apply_",-6.477,1.311,7.79e-07,2208
+"Other tasks and ages","Math test","Pupils, grade 7","No","succeed_",-9.854,1.244,2.33e-15,2208
+"Other tasks and ages","Math test","Pupils, grade 8","No","perf_",-11.054,0.788,1.07e-44,3367
+"Other tasks and ages","Math test","Pupils, grade 8","No","apply_",-3.678,0.998,0.00023,3367
+"Other tasks and ages","Math test","Pupils, grade 8","No","succeed_",-7.187,0.931,1.17e-14,3367
+"Other tasks and ages","Math test","Pupils, grade 9","No","perf_",-11.802,1.452,4.41e-16,1031
+"Other tasks and ages","Math test","Pupils, grade 9","No","apply_",-3.857,1.824,0.0345,1031
+"Other tasks and ages","Math test","Pupils, grade 9","No","succeed_",-7.407,1.734,1.95e-05,1031
+"Other tasks and ages","Math test","Pupils, grade 10","No","perf_",-12.145,1.415,9.16e-18,989
+"Other tasks and ages","Math test","Pupils, grade 10","No","apply_",-6.924,1.883,0.000237,989
+"Other tasks and ages","Math test","Pupils, grade 10","No","succeed_",-8.403,1.757,1.72e-06,989
+"Other tasks and ages","Math test","Pupils, grade 11","No","perf_",-11.396,1.492,2.21e-14,871
+"Other tasks and ages","Math test","Pupils, grade 11","No","apply_",-0.289,1.978,0.884,871
+"Other tasks and ages","Math test","Pupils, grade 11","No","succeed_",-4.577,1.686,0.00663,871
+"Other tasks and ages","Math test","Pupils, grade 12","No","perf_",-10.441,1.743,2.1e-09,650
+"Other tasks and ages","Math test","Pupils, grade 12","No","apply_",-5.773,2.383,0.0154,650
+"Other tasks and ages","Math test","Pupils, grade 12","No","succeed_",-7.286,2.159,0.000739,650
+"Other tasks and ages","Verbal test","Adults, wave 5","Yes","perf_",-0.925,1.941,0.634,305
+"Other tasks and ages","Verbal test","Adults, wave 5","Yes","apply_",-1.342,2.761,0.627,305
+"Other tasks and ages","Verbal test","Adults, wave 5","Yes","succeed_",-1.356,2.612,0.604,305
+"Other tasks and ages","Math test","Pupils, grade 6","Yes","perf_",-3.995,1.447,0.00575,1521
+"Other tasks and ages","Math test","Pupils, grade 6","Yes","apply_",-4.542,1.735,0.00887,1521
+"Other tasks and ages","Math test","Pupils, grade 6","Yes","succeed_",-5.019,1.678,0.00278,1521
+"Other tasks and ages","Math test","Pupils, grade 7","Yes","perf_",-7.098,1.188,2.3e-09,2208
+"Other tasks and ages","Math test","Pupils, grade 7","Yes","apply_",-4.019,1.383,0.00366,2208
+"Other tasks and ages","Math test","Pupils, grade 7","Yes","succeed_",-7.416,1.358,4.71e-08,2208
+"Other tasks and ages","Math test","Pupils, grade 8","Yes","perf_",-6.982,0.908,1.46e-14,3367
+"Other tasks and ages","Math test","Pupils, grade 8","Yes","apply_",-2.348,1.035,0.0233,3367
+"Other tasks and ages","Math test","Pupils, grade 8","Yes","succeed_",-4.943,1.015,1.1e-06,3367
+"Other tasks and ages","Math test","Pupils, grade 9","Yes","perf_",-6.508,1.664,9.17e-05,1031
+"Other tasks and ages","Math test","Pupils, grade 9","Yes","apply_",-3.426,1.868,0.0666,1031
+"Other tasks and ages","Math test","Pupils, grade 9","Yes","succeed_",-4.61,1.831,0.0118,1031
+"Other tasks and ages","Math test","Pupils, grade 10","Yes","perf_",-9.548,1.732,3.53e-08,989
+"Other tasks and ages","Math test","Pupils, grade 10","Yes","apply_",-6.653,1.872,0.000379,989
+"Other tasks and ages","Math test","Pupils, grade 10","Yes","succeed_",-7.115,1.927,0.000222,989
+"Other tasks and ages","Math test","Pupils, grade 11","Yes","perf_",-6.745,1.74,0.000106,871
+"Other tasks and ages","Math test","Pupils, grade 11","Yes","apply_",0.003,1.979,0.999,871
+"Other tasks and ages","Math test","Pupils, grade 11","Yes","succeed_",-5.098,1.885,0.00683,871
+"Other tasks and ages","Math test","Pupils, grade 12","Yes","perf_",-6.242,2.099,0.00294,650
+"Other tasks and ages","Math test","Pupils, grade 12","Yes","apply_",-5.617,2.392,0.0189,650
+"Other tasks and ages","Math test","Pupils, grade 12","Yes","succeed_",-8.198,2.32,0.000409,650

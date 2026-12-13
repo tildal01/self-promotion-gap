@@ -5,7 +5,17 @@ Interactive website for our replication of Exley & Kessler (2022), *The Gender G
 - `index.html`: the website (summary, sections, exam questions)
 - `chart.html`: interactive chart, made in R with plotly
 - `table.html`: interactive results table, made in R with DT
-- `code/`: the R code that creates `chart.html` and `table.html`
+- `code/`: the R code that creates `chart.html` (`make_chart.R`) and `table.html` (`make_table.R`)
+- `data/`: the authors' data files used by the code (from https://doi.org/10.7910/DVN/YSWKHY)
+
+To rebuild the chart and table, run from the repository root:
+
+```sh
+Rscript code/make_chart.R
+Rscript code/make_table.R
+```
+
+Packages: haven, plotly, DT, htmlwidgets, sandwich, lmtest (and pandoc for self-contained HTML).
 
 ## For teammates: how to deliver the chart and table
 
