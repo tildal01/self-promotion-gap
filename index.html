@@ -4,250 +4,336 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Do Women Sell Themselves Short? | The Gender Gap in Self-Promotion</title>
+<meta name="description" content="An interactive look at Exley & Kessler (2022), The Gender Gap in Self-Promotion: women rate their own performance lower than men with exactly the same test score.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #1d2433;
-    --muted: #5b6475;
-    --line: #e3e6ec;
-    --bg: #fbfaf7;
-    --card: #ffffff;
-    --accent: #2f5d8a;
-    --accent-soft: #eaf1f8;
-    --tip: #f3f7ef;
-    --tip-line: #6b8f4e;
+    --ink: #121212;
+    --muted: #5a6470;
+    --line: #dfe4e8;
+    --bg: #ffffff;
+    --pale: #e3ecf0;
+    --red: #e3120b;
+    --slate: #2e6f8e;
+    --women: #e3120b;
+    --men: #2e6f8e;
+    --serif: "Source Serif 4", Georgia, serif;
+    --sans: Inter, system-ui, -apple-system, sans-serif;
   }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font: 17px/1.65 Georgia, "Times New Roman", serif;
-  }
-  header {
-    background: var(--accent);
-    color: #fff;
-    padding: 56px 20px 96px;
-  }
-  .wrap { max-width: 820px; margin: 0 auto; padding: 0 20px; }
-  header .wrap { padding: 0; }
-  .kicker {
-    font: 600 13px/1.4 system-ui, sans-serif;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    opacity: .8;
-    margin: 0 0 10px;
-  }
-  h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 14px; }
-  header p.sub { margin: 0; font-size: 18px; opacity: .92; }
-  header a { color: #fff; }
-  main { padding: 40px 0 60px; }
-  h2 {
-    font-size: 26px;
-    line-height: 1.25;
-    margin: 52px 0 12px;
-    padding-top: 8px;
-    border-top: 1px solid var(--line);
-  }
-  .summary {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-left: 5px solid var(--accent);
-    border-radius: 8px;
-    padding: 24px 28px;
-    margin-top: -56px;
-    box-shadow: 0 6px 24px rgba(20, 30, 50, .08);
-  }
-  .summary h2 { border: 0; margin: 0 0 12px; padding: 0; font-size: 22px; }
-  .summary dl { margin: 0; display: grid; grid-template-columns: 130px 1fr; gap: 10px 16px; }
-  .summary dt { font: 700 14px/1.6 system-ui, sans-serif; color: var(--accent); padding-top: 2px; }
-  .summary dd { margin: 0; }
-  @media (max-width: 560px) {
-    .summary dl { grid-template-columns: 1fr; gap: 2px; }
-    .summary dd { margin-bottom: 10px; }
-  }
-  .big-number {
-    display: flex; gap: 16px; flex-wrap: wrap; margin: 20px 0 8px;
-  }
-  .big-number div {
-    flex: 1 1 180px;
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    padding: 14px 18px;
-  }
-  .big-number strong { display: block; font-size: 30px; color: var(--accent); line-height: 1.2; }
-  .big-number span { font: 14px/1.4 system-ui, sans-serif; color: var(--muted); }
-  .embed {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    margin: 20px 0 8px;
-    overflow: hidden;
-  }
-  .embed iframe { display: block; width: 100%; height: 560px; border: 0; }
-  .caption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin: 6px 0 0; }
-  details {
-    background: var(--tip);
-    border: 1px solid #dfe8d6;
-    border-left: 4px solid var(--tip-line);
-    border-radius: 6px;
-    padding: 10px 16px;
-    margin: 10px 0 26px;
-  }
-  summary { cursor: pointer; font: 600 15px/1.5 system-ui, sans-serif; color: var(--tip-line); }
-  h3.q { font-size: 20px; line-height: 1.3; margin: 34px 0 8px; }
-  ol.parts { list-style: lower-alpha; padding-left: 26px; }
-  ol.parts li { margin: 4px 0; }
-  .qtable { border-collapse: collapse; margin: 12px 0; font: 15px/1.5 system-ui, sans-serif; width: 100%; max-width: 520px; }
-  .qtable th, .qtable td { border-bottom: 1px solid var(--line); padding: 6px 10px; text-align: left; }
-  .qtable th { color: var(--muted); font-weight: 600; }
-  .qtable td + td, .qtable th + th { text-align: right; }
-  .level {
-    font: 700 12px/1 system-ui, sans-serif;
-    text-transform: uppercase;
-    letter-spacing: .06em;
-    padding: 4px 8px;
-    border-radius: 4px;
-    background: var(--accent-soft);
-    color: var(--accent);
-    margin-right: 8px;
-    vertical-align: 2px;
-  }
-  footer {
-    border-top: 1px solid var(--line);
-    padding: 24px 0 40px;
-    font: 14px/1.6 system-ui, sans-serif;
-    color: var(--muted);
-  }
-  footer a { color: var(--accent); }
+  * { box-sizing: border-box; min-width: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.65 var(--serif); overflow-x: clip; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  .narrow { max-width: 720px; }
+  a { color: var(--slate); }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
 
-<header>
+<style>
+  .hero { background: #fff; color: var(--ink); padding: 0 0 56px; border-bottom: 1px solid var(--line); position: relative; overflow: hidden; }
+  .hero::before { content: ""; position: absolute; top: 0; left: 0; width: 120px; height: 8px; background: var(--red); }
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 56px; align-items: center; padding-top: 72px; }
+  .tag { font: 600 13px/1.4 var(--sans); color: var(--red); margin: 0 0 14px; }
+  .hero h1 { font: 700 clamp(36px, 5.4vw, 60px)/1.05 var(--serif); margin: 0 0 20px; letter-spacing: -0.01em; }
+  .lede { font-size: 20px; line-height: 1.5; color: #3c4650; margin: 0 0 22px; }
+  .cite { font: 14px/1.5 var(--sans); color: var(--muted); margin: 0; }
+  .cite em { color: var(--ink); }
+  .viz { margin: 0; background: #f7f9fa; border-radius: 14px; padding: 26px 26px 20px; border: 1px solid var(--line); }
+  .viz h2 { font: 600 15px/1.4 var(--sans); color: var(--ink); margin: 0 0 4px; }
+  .viz .note { font: 13px/1.45 var(--sans); color: var(--muted); margin: 0 0 22px; }
+  .row { margin: 0 0 26px; }
+  .row-label { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; font: 600 14px/1.4 var(--sans); margin-bottom: 10px; }
+  .row-label span:last-child { font-weight: 500; color: var(--muted); }
+  .track { position: relative; height: 34px; }
+  .track::before { content: ""; position: absolute; left: 0; right: 0; top: 16px; height: 2px; background: #cfd8de; }
+  .span { position: absolute; top: 15px; height: 4px; border-radius: 2px; }
+  .dot { position: absolute; top: 8px; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; }
+  .dot.actual { background: #fff; border: 3px solid var(--ink); }
+  .dot.believed { border: 3px solid #f7f9fa; }
+  .women .span, .women .dot.believed { background: var(--women); }
+  .men .span, .men .dot.believed { background: var(--men); }
+  .axis { display: flex; justify-content: space-between; font: 12px/1 var(--sans); color: var(--muted); border-top: 1px solid #cfd8de; padding-top: 8px; }
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; font: 13px/1.4 var(--sans); color: #3c4650; margin-top: 16px; }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+  .legend .a { border: 2px solid var(--ink); }
+  .legend .b { background: linear-gradient(90deg, var(--women) 50%, var(--men) 50%); }
+  @media (max-width: 860px) { .hero .wrap { grid-template-columns: 1fr; gap: 36px; padding-top: 56px; } }
+</style>
+<header class="hero">
   <div class="wrap">
-    <p class="kicker">Empirical Methods · Replication project</p>
-    <h1>Do Women Sell Themselves Short?</h1>
-    <p class="sub">An interactive look at Exley &amp; Kessler (2022), <em>The Gender Gap in Self-Promotion</em>, Quarterly Journal of Economics</p>
+    <div>
+      <p class="tag">Empirical Methods · Replication project</p>
+      <h1>Do women sell themselves short?</h1>
+      <p class="lede">Women and men took the same test and scored about the same. Then they were asked how well they did. The answers were not the same at all.</p>
+      <p class="cite">Based on Exley &amp; Kessler (2022), <em>The Gender Gap in Self-Promotion</em>, Quarterly Journal of Economics</p>
+    </div>
+    <figure class="viz" aria-label="Average believed versus actual number of correct answers, by gender">
+      <h2>How many answers did you get right?</h2>
+      <p class="note">Average out of 20 questions, all versions of the math and science test</p>
+      <div class="row women">
+        <div class="row-label"><span>Women</span><span>scored 9.9 · believed 8.8</span></div>
+        <div class="track">
+          <div class="span" style="left:35%;width:13.75%"></div>
+          <div class="dot believed" style="left:35%"></div>
+          <div class="dot actual" style="left:48.75%"></div>
+        </div>
+      </div>
+      <div class="row men">
+        <div class="row-label"><span>Men</span><span>scored 9.3 · believed 11.1</span></div>
+        <div class="track">
+          <div class="span" style="left:41.25%;width:22.5%"></div>
+          <div class="dot actual" style="left:41.25%"></div>
+          <div class="dot believed" style="left:63.75%"></div>
+        </div>
+      </div>
+      <div class="axis"><span>6</span><span>8</span><span>10</span><span>12</span><span>14</span></div>
+      <div class="legend"><span><i class="a"></i>Actual score</span><span><i class="b"></i>What they believed</span></div>
+    </figure>
   </div>
 </header>
 
-<main class="wrap">
-
-  <section class="summary" aria-label="Summary of the study">
-    <h2>The study in a nutshell</h2>
-    <dl>
-      <dt>Why it matters</dt>
-      <dd>How people describe their own abilities shapes who gets hired, paid more and promoted, especially when those decisions are subjective.</dd>
-      <dt>The question</dt>
-      <dd>Do women rate their own performance lower than men who did equally well?</dd>
-      <dt>How</dt>
-      <dd>Almost 4,000 online participants took the same math and science test and then rated how well they thought they had done. Some knew an employer might see their answers; others answered in private.</dd>
-      <dt>The answer</dt>
-      <dd>Yes. Women rated themselves about 13 points lower (on a 0–100 scale) than men with the same score. The gap shrinks but does not disappear when people learn their real score, and it shows up even when there is nothing to gain from bragging.</dd>
-      <dt>But</dt>
-      <dd>Gender is not randomly assigned, so we can show that the gap exists, but not exactly why.</dd>
-    </dl>
-  </section>
-
-  <h2>Why does self-promotion matter?</h2>
-  <p>Job interviews, performance reviews and salary negotiations all ask people to describe how good they are. When the person deciding cannot measure ability directly, these self-descriptions matter. If two people are equally skilled but one describes themselves more modestly, that person may end up with a worse job or a lower salary, even though nothing about their actual ability is different.</p>
-
-  <h2>What did the researchers do?</h2>
-  <p>Participants answered 20 math and science questions. Afterwards, they said how many they thought they got right and how strongly they agreed with statements such as “I performed well on the test” on a scale from 0 to 100.</p>
-  <p>The key trick is the comparison: because everyone took the same test, the researchers can compare women and men <strong>who got exactly the same number of answers right</strong>. Any remaining difference in how they rate themselves cannot be explained by actual performance. Participants were also randomly told either that an employer might see their answers (and use them for hiring and pay) or that their answers would stay private.</p>
-  <p>Besides “I performed well”, participants also rated how much they agreed with “I would apply for a job that needs these skills” and “I would succeed in such a job”. The researchers ran the same test with more than 10,000 school students in grades 6 to 12, to see how early the gap appears.</p>
-  <p>For our replication, we used the authors’ public data and re-ran their analysis ourselves. Our numbers match the published ones.</p>
-
-  <h2>Same score, different self-image</h2>
-  <div class="big-number">
-    <div><strong>9.9 vs 9.3</strong><span>questions actually answered correctly (women vs men)</span></div>
-    <div><strong>8.8 vs 11.1</strong><span>questions they <em>believed</em> they got right (women vs men)</span></div>
+<style>
+  .stats { background: var(--pale); }
+  .stats .wrap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .stat { padding: 28px 24px 28px 0; border-right: 1px solid #c9d6dd; margin-right: 24px; }
+  .stat:last-child { border-right: 0; margin-right: 0; }
+  .stat strong { display: block; font: 700 38px/1.1 var(--serif); color: var(--ink); }
+  .stat strong.hot { color: var(--red); }
+  .stat span { font: 14px/1.45 var(--sans); color: #3c4650; }
+  @media (max-width: 760px) {
+    .stats .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stat { border-right: 0; margin-right: 0; padding: 20px 12px 20px 0; }
+  }
+</style>
+<section class="stats" aria-label="Key numbers">
+  <div class="wrap">
+    <div class="stat"><strong class="hot">−12.7</strong><span>points: how much lower women rate their performance than men with the same score (0–100 scale)</span></div>
+    <div class="stat"><strong>−7.0</strong><span>points: the gap that remains after everyone learns their real score</span></div>
+    <div class="stat"><strong>3,892</strong><span>adults in the main experiment, plus 10,637 school students</span></div>
+    <div class="stat"><strong>✓</strong><span>Our replication matches the published numbers exactly</span></div>
   </div>
-  <p>On average, women actually did slightly better on the test than men. Yet women believed they had done worse than they really had, while men believed they had done better. The chart below lets you explore this gap yourself.</p>
-  <div class="embed">
-    <iframe src="chart.html" title="Interactive chart"></iframe>
+</section>
+
+<style>
+  .toc { position: sticky; top: 0; z-index: 5; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
+  .toc .wrap { display: flex; gap: 26px; overflow-x: auto; scrollbar-width: none; }
+  .toc a { flex: none; font: 500 14px/1 var(--sans); color: var(--muted); text-decoration: none; padding: 18px 0 16px; border-bottom: 2px solid transparent; }
+  .toc a:hover, .toc a:focus-visible { color: var(--ink); border-bottom-color: var(--red); outline: none; }
+</style>
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <a href="#short">The short version</a>
+    <a href="#why">Why it matters</a>
+    <a href="#how">The experiment</a>
+    <a href="#beliefs">Confidence gap</a>
+    <a href="#results">The numbers</a>
+    <a href="#trust">Can we trust it?</a>
+    <a href="#quiz">Test yourself</a>
   </div>
-  <p class="caption">Use the menu to switch between what people believed and how they rated themselves before and after learning their real score. Hover over a point for exact values; the thin bars show the 95% confidence interval.</p>
-  <p>Two things stand out. First, at almost every score women believed they did worse than men with exactly the same result. Second, telling people their real score helps, but only partly: among high scorers the gap disappears, while among low and middle scorers women still rate themselves clearly lower.</p>
+</nav>
 
-  <h2>How big is the gap, and does it go away?</h2>
-  <p>Each number in the table is the difference between how women and men rate themselves, <strong>comparing people with the same test score</strong>. A value of −12.7 means women rated their performance 12.7 points lower than men who did equally well. Switch between the versions to see whether the gap survives when people learn their real score, when nobody else sees their answer, or when we account for more differences between participants.</p>
-  <div class="embed">
-    <iframe src="table.html" title="Interactive results table"></iframe>
+<style>
+  main { padding: 56px 0 72px; }
+  section.block { padding: 8px 0 40px; }
+  h2.sec { font: 700 clamp(28px, 3.6vw, 38px)/1.12 var(--serif); margin: 36px 0 16px; letter-spacing: -0.005em; }
+  h2.sec::before { content: ""; display: block; width: 44px; height: 4px; background: var(--red); margin-bottom: 18px; }
+  p { margin: 0 0 16px; }
+  .summary { border: 1px solid var(--line); border-radius: 14px; padding: 30px 32px; background: #fff; box-shadow: 0 10px 34px rgba(18, 18, 18, .07); }
+  .summary h2 { font: 700 24px/1.2 var(--serif); margin: 0 0 18px; }
+  .summary dl { margin: 0; display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 14px 22px; }
+  .summary dt { font: 600 13px/1.6 var(--sans); color: var(--slate); padding-top: 3px; }
+  .summary dd { margin: 0; }
+  .summary dd.answer { font-weight: 600; }
+  .summary dt.but { color: var(--red); }
+  @media (max-width: 600px) { .summary { padding: 24px 20px; } .summary dl { grid-template-columns: 1fr; gap: 2px; } .summary dd { margin-bottom: 12px; } }
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 24px 0 26px; }
+  .step { background: var(--pale); border-radius: 10px; padding: 18px 18px 16px; }
+  .step b { display: block; font: 600 13px/1.4 var(--sans); color: var(--slate); margin-bottom: 6px; }
+  .step span { font: 15px/1.5 var(--sans); color: #26303a; }
+  @media (max-width: 700px) { .steps { grid-template-columns: 1fr; } }
+  .pull { font: 600 22px/1.4 var(--serif); border-left: 4px solid var(--red); padding: 4px 0 4px 20px; margin: 26px 0; }
+  .embed { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; margin: 26px 0 10px; background: #fff; box-shadow: 0 6px 24px rgba(18, 18, 18, .05); }
+  .embed iframe { display: block; width: 100%; border: 0; }
+  .embed.chart iframe { height: 580px; }
+  .embed.table iframe { height: 540px; }
+  .caption { font: 14px/1.55 var(--sans); color: var(--muted); margin: 0 0 22px; }
+  .wide { max-width: 1000px; }
+</style>
+
+<main>
+  <div class="wrap narrow">
+
+    <section class="block" id="short">
+      <div class="summary">
+        <h2>The short version</h2>
+        <dl>
+          <dt>Why it matters</dt>
+          <dd>How people describe their own abilities shapes who gets hired, paid more and promoted, especially when those decisions are subjective.</dd>
+          <dt>The question</dt>
+          <dd>Do women rate their own performance lower than men who did equally well?</dd>
+          <dt>How</dt>
+          <dd>Almost 4,000 online participants took the same math and science test and then rated how well they thought they had done. Some knew an employer might see their answers; others answered in private.</dd>
+          <dt>The answer</dt>
+          <dd class="answer">Yes. Women rated themselves about 13 points lower (on a 0–100 scale) than men with the same score. The gap shrinks but does not disappear when people learn their real score, and it shows up even when there is nothing to gain from bragging.</dd>
+          <dt class="but">But</dt>
+          <dd>Gender is not randomly assigned, so we can show that the gap exists, but not exactly why.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="block" id="why">
+      <h2 class="sec">Talking yourself up is part of the job</h2>
+      <p>Job interviews, performance reviews and salary negotiations all ask people to describe how good they are. When the person deciding cannot measure ability directly, these self-descriptions matter. If two people are equally skilled but one describes themselves more modestly, that person may end up with a worse job or a lower salary, even though nothing about their actual ability is different.</p>
+    </section>
+
+    <section class="block" id="how">
+      <h2 class="sec">One test, two very different self-assessments</h2>
+      <div class="steps">
+        <div class="step"><b>1. Take the test</b><span>20 math and science questions, the same for everyone.</span></div>
+        <div class="step"><b>2. Rate yourself</b><span>“I performed well on the test”, from 0 to 100.</span></div>
+        <div class="step"><b>3. Who is watching?</b><span>Randomly: an employer might see it, or it stays private.</span></div>
+      </div>
+      <p>Participants answered 20 math and science questions. Afterwards, they said how many they thought they got right and how strongly they agreed with statements such as “I performed well on the test” on a scale from 0 to 100.</p>
+      <p>The key trick is the comparison: because everyone took the same test, the researchers can compare women and men <strong>who got exactly the same number of answers right</strong>. Any remaining difference in how they rate themselves cannot be explained by actual performance. Participants were also randomly told either that an employer might see their answers (and use them for hiring and pay) or that their answers would stay private.</p>
+      <p>Besides “I performed well”, participants also rated how much they agreed with “I would apply for a job that needs these skills” and “I would succeed in such a job”. The researchers ran the same test with more than 10,000 school students in grades 6 to 12, to see how early the gap appears.</p>
+      <p>For our replication, we used the authors’ public data and re-ran their analysis ourselves. Our numbers match the published ones.</p>
+    </section>
+
   </div>
-  <p class="caption">Numbers from our replication of Exley &amp; Kessler (2022). Points on a 0–100 scale.</p>
 
-  <h2>Can we trust the result?</h2>
-  <p>The gap is remarkably stable. It barely changes when we take into account age, education and political views, and it is still there in private, when there is nothing to gain from bragging. After people learn their true score, it shrinks from about 13 to about 7 points but does not vanish.</p>
-  <p>Still, we should be careful about the word “cause”. The experiment randomly decided <em>who</em> saw the employer framing, but nobody was randomly assigned to be a woman or a man. Women and men with the same score may still differ in other ways, for example in prior experience with math or in how they read a rating scale. We can therefore be confident that the gap exists, but less certain about exactly where it comes from. Interestingly, the researchers find no clear gap on a verbal test, which suggests that the type of task matters too.</p>
-  <p>We added our own checks. Comparing the employer and the private version in the same regression, the gap is almost the same size in both (the difference of 1.7 points is not statistically significant), so women do not seem to react differently to the chance to promote themselves. Adding controls for the study version barely moves the estimate (−13.6). If we also hold constant what people <em>believed</em> about their score, the gap falls to about −5. But this is a “bad control”: the beliefs are themselves part of the gender gap, so controlling for them hides part of what we want to measure.</p>
+  <div class="wrap wide">
+    <section class="block" id="beliefs">
+      <div class="narrow" style="margin:0 auto">
+        <h2 class="sec">Equally good, less confident</h2>
+        <p>On average, women actually did slightly better on the test than men. Yet women believed they had done worse than they really had, while men believed they had done better. The chart below lets you explore this gap yourself.</p>
+      </div>
+      <div class="embed chart">
+        <iframe src="chart.html" title="Interactive chart: believed and self-rated performance by actual score and gender"></iframe>
+      </div>
+      <div class="narrow" style="margin:0 auto">
+        <p class="caption">Use the menu to switch between what people believed and how they rated themselves before and after learning their real score. Hover over a point for exact values; the thin bars show the 95% confidence interval.</p>
+        <p>Two things stand out. First, at almost every score women believed they did worse than men with exactly the same result. Second, telling people their real score helps, but only partly: among high scorers the gap disappears, while among low and middle scorers women still rate themselves clearly lower.</p>
+      </div>
+    </section>
 
-  <h2>Test yourself</h2>
-  <p>Three exam-style questions, from easy to hard.</p>
+    <section class="block" id="results">
+      <div class="narrow" style="margin:0 auto">
+        <h2 class="sec">A gap that refuses to disappear</h2>
+        <p>Each number in the table is the difference between how women and men rate themselves, <strong>comparing people with the same test score</strong>. A value of −12.7 means women rated their performance 12.7 points lower than men who did equally well. Switch between the versions to see whether the gap survives when people learn their real score, when nobody else sees their answer, or when we account for more differences between participants.</p>
+      </div>
+      <div class="embed table">
+        <iframe src="table.html" title="Interactive table of estimated gender gaps"></iframe>
+      </div>
+      <div class="narrow" style="margin:0 auto">
+        <p class="caption">Numbers from our replication of Exley &amp; Kessler (2022). Points on a 0–100 scale.</p>
+      </div>
+    </section>
+  </div>
 
-  <h3 class="q"><span class="level">Easy</span>Interpreting the gender gap</h3>
-  <p>In the Self-Promotion condition, an OLS regression of self-evaluation on a female indicator and test-score fixed effects produces a female coefficient of −12.68, with a robust standard error of 2.96. Self-evaluation is measured on a scale from 0 to 100.</p>
-  <ol class="parts">
-    <li>Interpret the coefficient. Does it mean that women answered 12.68 fewer questions correctly?</li>
-    <li>Is the estimated gap statistically significant at the 5% level? Is statistical significance sufficient to establish that the gap is economically important?</li>
-  </ol>
-  <details><summary>Show suggested answer</summary>
-    <ol class="parts">
-      <li>Women rate their performance 12.68 points lower than men with the same test score, on average according to the model. This is a difference in subjective evaluations, not in the number of correct answers.</li>
-      <li>The test statistic is approximately −12.68 / 2.96 = −4.28, so we reject a zero coefficient at the 5% level. An approximate 95% confidence interval is [−18.48, −6.88]. Economic importance requires considering the magnitude and context: a gap of almost 13 points on a 100-point scale is substantial, but this regression alone does not quantify its consequences for real-world wages or hiring.</li>
-    </ol>
-  </details>
+  <div class="wrap narrow">
+    <section class="block" id="trust">
+      <h2 class="sec">What we can, and can’t, conclude</h2>
+      <p>The gap is remarkably stable. It barely changes when we take into account age, education and political views, and it is still there in private, when there is nothing to gain from bragging. After people learn their true score, it shrinks from about 13 to about 7 points but does not vanish.</p>
+      <p class="pull">We can be confident that the gap exists. We are less certain about exactly where it comes from.</p>
+      <p>We should be careful about the word “cause”. The experiment randomly decided <em>who</em> saw the employer framing, but nobody was randomly assigned to be a woman or a man. Women and men with the same score may still differ in other ways, for example in prior experience with math or in how they read a rating scale. Interestingly, the researchers find no clear gap on a verbal test, which suggests that the type of task matters too.</p>
+      <p>We added our own checks. Comparing the employer and the private version in the same regression, the gap is almost the same size in both (the difference of 1.7 points is not statistically significant), so women do not seem to react differently to the chance to promote themselves. Adding controls for the study version barely moves the estimate (−13.6). If we also hold constant what people <em>believed</em> about their score, the gap falls to about −5. But this is a “bad control”: the beliefs are themselves part of the gender gap, so controlling for them hides part of what we want to measure.</p>
+    </section>
 
-  <h3 class="q"><span class="level">Medium</span>Could age explain part of the gap?</h3>
-  <p>Suppose the baseline regression controls for test score but omits age. Assume that, conditional on test score:</p>
-  <ul>
-    <li>Women are, on average, two years older than men.</li>
-    <li>Each additional year of age reduces self-evaluation by 0.30 points.</li>
-    <li>The model including age satisfies the conditional mean-zero assumption.</li>
-  </ul>
-  <ol class="parts">
-    <li>Use the omitted variable bias formula to calculate the bias in the female coefficient when age is omitted.</li>
-    <li>Would adding age make the female coefficient more negative or less negative? Explain the intuition.</li>
-    <li>If adding age barely changes the coefficient, does this establish that omitted variable bias is absent?</li>
-  </ol>
-  <details><summary>Show suggested answer</summary>
-    <ol class="parts">
-      <li>Bias = (effect of age on self-evaluation) × (difference in age between women and men) = (−0.30) × 2 = −0.60. Omitting age makes the female coefficient 0.60 points more negative.</li>
-      <li>Adding age makes it less negative. Without age controls, the regression attributes to gender some of the lower self-evaluations associated with women being older. A baseline coefficient of −12.68 would therefore become −12.08 under these assumptions.</li>
-      <li>No. Stability after controlling for age only addresses this particular observable characteristic. Other factors, such as prior math experience or differences in interpreting rating scales, could still generate omitted variable bias.</li>
-    </ol>
-  </details>
+<style>
+  #quiz h2.sec + p { color: var(--muted); }
+  h3.q { font: 700 22px/1.3 var(--serif); margin: 40px 0 10px; padding-top: 28px; border-top: 1px solid var(--line); }
+  .level { display: inline-block; font: 600 12px/1 var(--sans); padding: 6px 10px; border-radius: 999px; margin-right: 10px; vertical-align: 4px; }
+  .level.easy { background: #e5f2ea; color: #1f6b3a; }
+  .level.medium { background: var(--pale); color: var(--slate); }
+  .level.hard { background: #fde4e3; color: #b00d08; }
+  ol.parts { list-style: lower-alpha; padding-left: 26px; margin: 0 0 16px; }
+  ol.parts li { margin: 6px 0; }
+  .qtable { border-collapse: collapse; margin: 12px 0 18px; font: 15px/1.5 var(--sans); width: 100%; max-width: 520px; }
+  .qtable th, .qtable td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+  .qtable th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  .qtable td + td, .qtable th + th { text-align: right; }
+  details { border: 1px solid var(--line); border-radius: 10px; margin: 14px 0 8px; background: #fafbfc; }
+  summary { cursor: pointer; list-style: none; font: 600 15px/1.4 var(--sans); color: var(--slate); padding: 14px 18px; min-height: 44px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "+"; display: inline-block; width: 20px; font-weight: 700; }
+  details[open] summary::before { content: "−"; }
+  summary:focus-visible { outline: 2px solid var(--slate); outline-offset: 2px; border-radius: 10px; }
+  details > ol.parts { padding: 0 22px 8px 44px; }
+  footer { background: #f7f9fa; border-top: 1px solid var(--line); color: var(--muted); padding: 40px 0 48px; font: 14px/1.6 var(--sans); }
+  footer a { color: var(--slate); }
+  footer p { margin: 0 0 8px; }
+</style>
+    <section class="block" id="quiz">
+      <h2 class="sec">Test yourself</h2>
+      <p>Three exam-style questions, from easy to hard. Try them first, then open the suggested answer.</p>
 
-  <h3 class="q"><span class="level">Hard</span>What does the experiment identify?</h3>
-  <p>In the first wave, participants were randomly assigned to the Self-Promotion or Private condition. Consider a regression including a female indicator, a Self-Promotion indicator, their interaction, and test-score fixed effects. The estimated coefficients are:</p>
-  <table class="qtable">
-    <thead><tr><th>Variable</th><th>Coefficient</th><th>Robust standard error</th></tr></thead>
-    <tbody>
-      <tr><td>Self-Promotion</td><td>6.25</td><td>2.72</td></tr>
-      <tr><td>Female × Self-Promotion</td><td>1.66</td><td>4.04</td></tr>
-    </tbody>
-  </table>
-  <ol class="parts">
-    <li>What is the estimated effect of assignment to Self-Promotion for men? What is it for women?</li>
-    <li>Do these results provide evidence that self-promotion incentives affect women and men differently? Do they prove that the effects are identical?</li>
-    <li>Explain why random assignment supports a causal interpretation of the experimental condition’s effect, but does not establish that being a woman causes lower self-evaluation.</li>
-  </ol>
-  <details><summary>Show suggested answer</summary>
-    <ol class="parts">
-      <li>For men, the estimated effect is 6.25 points. For women, it is 6.25 + 1.66 = 7.91 points.</li>
-      <li>The interaction measures the difference between these effects. Its test statistic is approximately 1.66 / 4.04 = 0.41, so the difference is not statistically significant at the 5% level. This is insufficient evidence of different effects; it does not prove equality. The standard error of the estimated effect for women also requires the covariance between the two coefficient estimates.</li>
-      <li>Random assignment makes the experimental condition independent of participants’ pre-existing characteristics, supporting causal comparisons between conditions. Gender was not randomly assigned. Women and men may differ in unobserved characteristics even at the same test score, so the female coefficient describes a conditional gender gap rather than automatically identifying a causal effect of gender.</li>
-    </ol>
-  </details>
+      <h3 class="q"><span class="level easy">Easy</span>Interpreting the gender gap</h3>
+      <p>In the Self-Promotion condition, an OLS regression of self-evaluation on a female indicator and test-score fixed effects produces a female coefficient of −12.68, with a robust standard error of 2.96. Self-evaluation is measured on a scale from 0 to 100.</p>
+      <ol class="parts">
+        <li>Interpret the coefficient. Does it mean that women answered 12.68 fewer questions correctly?</li>
+        <li>Is the estimated gap statistically significant at the 5% level? Is statistical significance sufficient to establish that the gap is economically important?</li>
+      </ol>
+      <details><summary>Show suggested answer</summary>
+        <ol class="parts">
+          <li>Women rate their performance 12.68 points lower than men with the same test score, on average according to the model. This is a difference in subjective evaluations, not in the number of correct answers.</li>
+          <li>The test statistic is approximately −12.68 / 2.96 = −4.28, so we reject a zero coefficient at the 5% level. An approximate 95% confidence interval is [−18.48, −6.88]. Economic importance requires considering the magnitude and context: a gap of almost 13 points on a 100-point scale is substantial, but this regression alone does not quantify its consequences for real-world wages or hiring.</li>
+        </ol>
+      </details>
 
+      <h3 class="q"><span class="level medium">Medium</span>Could age explain part of the gap?</h3>
+      <p>Suppose the baseline regression controls for test score but omits age. Assume that, conditional on test score:</p>
+      <ul>
+        <li>Women are, on average, two years older than men.</li>
+        <li>Each additional year of age reduces self-evaluation by 0.30 points.</li>
+        <li>The model including age satisfies the conditional mean-zero assumption.</li>
+      </ul>
+      <ol class="parts">
+        <li>Use the omitted variable bias formula to calculate the bias in the female coefficient when age is omitted.</li>
+        <li>Would adding age make the female coefficient more negative or less negative? Explain the intuition.</li>
+        <li>If adding age barely changes the coefficient, does this establish that omitted variable bias is absent?</li>
+      </ol>
+      <details><summary>Show suggested answer</summary>
+        <ol class="parts">
+          <li>Bias = (effect of age on self-evaluation) × (difference in age between women and men) = (−0.30) × 2 = −0.60. Omitting age makes the female coefficient 0.60 points more negative.</li>
+          <li>Adding age makes it less negative. Without age controls, the regression attributes to gender some of the lower self-evaluations associated with women being older. A baseline coefficient of −12.68 would therefore become −12.08 under these assumptions.</li>
+          <li>No. Stability after controlling for age only addresses this particular observable characteristic. Other factors, such as prior math experience or differences in interpreting rating scales, could still generate omitted variable bias.</li>
+        </ol>
+      </details>
+
+      <h3 class="q"><span class="level hard">Hard</span>What does the experiment identify?</h3>
+      <p>In the first wave, participants were randomly assigned to the Self-Promotion or Private condition. Consider a regression including a female indicator, a Self-Promotion indicator, their interaction, and test-score fixed effects. The estimated coefficients are:</p>
+      <table class="qtable">
+        <thead><tr><th>Variable</th><th>Coefficient</th><th>Robust standard error</th></tr></thead>
+        <tbody>
+          <tr><td>Self-Promotion</td><td>6.25</td><td>2.72</td></tr>
+          <tr><td>Female × Self-Promotion</td><td>1.66</td><td>4.04</td></tr>
+        </tbody>
+      </table>
+      <ol class="parts">
+        <li>What is the estimated effect of assignment to Self-Promotion for men? What is it for women?</li>
+        <li>Do these results provide evidence that self-promotion incentives affect women and men differently? Do they prove that the effects are identical?</li>
+        <li>Explain why random assignment supports a causal interpretation of the experimental condition’s effect, but does not establish that being a woman causes lower self-evaluation.</li>
+      </ol>
+      <details><summary>Show suggested answer</summary>
+        <ol class="parts">
+          <li>For men, the estimated effect is 6.25 points. For women, it is 6.25 + 1.66 = 7.91 points.</li>
+          <li>The interaction measures the difference between these effects. Its test statistic is approximately 1.66 / 4.04 = 0.41, so the difference is not statistically significant at the 5% level. This is insufficient evidence of different effects; it does not prove equality. The standard error of the estimated effect for women also requires the covariance between the two coefficient estimates.</li>
+          <li>Random assignment makes the experimental condition independent of participants’ pre-existing characteristics, supporting causal comparisons between conditions. Gender was not randomly assigned. Women and men may differ in unobserved characteristics even at the same test score, so the female coefficient describes a conditional gender gap rather than automatically identifying a causal effect of gender.</li>
+        </ol>
+      </details>
+
+    </section>
+  </div>
 </main>
 
 <footer>
-  <div class="wrap">
-    Based on Exley, C. L. &amp; Kessler, J. B. (2022). The Gender Gap in Self-Promotion. <em>Quarterly Journal of Economics</em>, 137(3).
-    <a href="https://academic.oup.com/qje/article/137/3/1345/6513425">Paper</a> ·
-    <a href="https://doi.org/10.7910/DVN/YSWKHY">Data</a>
+  <div class="wrap narrow">
+    <p>Based on Exley, C. L. &amp; Kessler, J. B. (2022). The Gender Gap in Self-Promotion. <em>Quarterly Journal of Economics</em>, 137(3).</p>
+    <p><a href="https://academic.oup.com/qje/article/137/3/1345/6513425">Read the paper</a> · <a href="https://doi.org/10.7910/DVN/YSWKHY">Replication data</a> · <a href="https://github.com/tildal01/self-promotion-gap">Code on GitHub</a></p>
   </div>
 </footer>
 
