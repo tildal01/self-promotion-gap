@@ -95,7 +95,13 @@
     margin: 10px 0 26px;
   }
   summary { cursor: pointer; font: 600 15px/1.5 system-ui, sans-serif; color: var(--tip-line); }
-  .q { margin: 22px 0 6px; }
+  h3.q { font-size: 20px; line-height: 1.3; margin: 34px 0 8px; }
+  ol.parts { list-style: lower-alpha; padding-left: 26px; }
+  ol.parts li { margin: 4px 0; }
+  .qtable { border-collapse: collapse; margin: 12px 0; font: 15px/1.5 system-ui, sans-serif; width: 100%; max-width: 520px; }
+  .qtable th, .qtable td { border-bottom: 1px solid var(--line); padding: 6px 10px; text-align: left; }
+  .qtable th { color: var(--muted); font-weight: 600; }
+  .qtable td + td, .qtable th + th { text-align: right; }
   .level {
     font: 700 12px/1 system-ui, sans-serif;
     text-transform: uppercase;
@@ -180,14 +186,60 @@
   <h2>Test yourself</h2>
   <p>Three exam-style questions, from easy to hard.</p>
 
-  <p class="q"><span class="level">Easy</span>Question 1 goes here.</p>
-  <details><summary>Show answer</summary><p>Answer goes here.</p></details>
+  <h3 class="q"><span class="level">Easy</span>Interpreting the gender gap</h3>
+  <p>In the Self-Promotion condition, an OLS regression of self-evaluation on a female indicator and test-score fixed effects produces a female coefficient of −12.68, with a robust standard error of 2.96. Self-evaluation is measured on a scale from 0 to 100.</p>
+  <ol class="parts">
+    <li>Interpret the coefficient. Does it mean that women answered 12.68 fewer questions correctly?</li>
+    <li>Is the estimated gap statistically significant at the 5% level? Is statistical significance sufficient to establish that the gap is economically important?</li>
+  </ol>
+  <details><summary>Show suggested answer</summary>
+    <ol class="parts">
+      <li>Women rate their performance 12.68 points lower than men with the same test score, on average according to the model. This is a difference in subjective evaluations, not in the number of correct answers.</li>
+      <li>The test statistic is approximately −12.68 / 2.96 = −4.28, so we reject a zero coefficient at the 5% level. An approximate 95% confidence interval is [−18.48, −6.88]. Economic importance requires considering the magnitude and context: a gap of almost 13 points on a 100-point scale is substantial, but this regression alone does not quantify its consequences for real-world wages or hiring.</li>
+    </ol>
+  </details>
 
-  <p class="q"><span class="level">Medium</span>Question 2 goes here.</p>
-  <details><summary>Show answer</summary><p>Answer goes here.</p></details>
+  <h3 class="q"><span class="level">Medium</span>Could age explain part of the gap?</h3>
+  <p>Suppose the baseline regression controls for test score but omits age. Assume that, conditional on test score:</p>
+  <ul>
+    <li>Women are, on average, two years older than men.</li>
+    <li>Each additional year of age reduces self-evaluation by 0.30 points.</li>
+    <li>The model including age satisfies the conditional mean-zero assumption.</li>
+  </ul>
+  <ol class="parts">
+    <li>Use the omitted variable bias formula to calculate the bias in the female coefficient when age is omitted.</li>
+    <li>Would adding age make the female coefficient more negative or less negative? Explain the intuition.</li>
+    <li>If adding age barely changes the coefficient, does this establish that omitted variable bias is absent?</li>
+  </ol>
+  <details><summary>Show suggested answer</summary>
+    <ol class="parts">
+      <li>Bias = (effect of age on self-evaluation) × (difference in age between women and men) = (−0.30) × 2 = −0.60. Omitting age makes the female coefficient 0.60 points more negative.</li>
+      <li>Adding age makes it less negative. Without age controls, the regression attributes to gender some of the lower self-evaluations associated with women being older. A baseline coefficient of −12.68 would therefore become −12.08 under these assumptions.</li>
+      <li>No. Stability after controlling for age only addresses this particular observable characteristic. Other factors, such as prior math experience or differences in interpreting rating scales, could still generate omitted variable bias.</li>
+    </ol>
+  </details>
 
-  <p class="q"><span class="level">Hard</span>Question 3 goes here.</p>
-  <details><summary>Show answer</summary><p>Answer goes here.</p></details>
+  <h3 class="q"><span class="level">Hard</span>What does the experiment identify?</h3>
+  <p>In the first wave, participants were randomly assigned to the Self-Promotion or Private condition. Consider a regression including a female indicator, a Self-Promotion indicator, their interaction, and test-score fixed effects. The estimated coefficients are:</p>
+  <table class="qtable">
+    <thead><tr><th>Variable</th><th>Coefficient</th><th>Robust standard error</th></tr></thead>
+    <tbody>
+      <tr><td>Self-Promotion</td><td>6.25</td><td>2.72</td></tr>
+      <tr><td>Female × Self-Promotion</td><td>1.66</td><td>4.04</td></tr>
+    </tbody>
+  </table>
+  <ol class="parts">
+    <li>What is the estimated effect of assignment to Self-Promotion for men? What is it for women?</li>
+    <li>Do these results provide evidence that self-promotion incentives affect women and men differently? Do they prove that the effects are identical?</li>
+    <li>Explain why random assignment supports a causal interpretation of the experimental condition’s effect, but does not establish that being a woman causes lower self-evaluation.</li>
+  </ol>
+  <details><summary>Show suggested answer</summary>
+    <ol class="parts">
+      <li>For men, the estimated effect is 6.25 points. For women, it is 6.25 + 1.66 = 7.91 points.</li>
+      <li>The interaction measures the difference between these effects. Its test statistic is approximately 1.66 / 4.04 = 0.41, so the difference is not statistically significant at the 5% level. This is insufficient evidence of different effects; it does not prove equality. The standard error of the estimated effect for women also requires the covariance between the two coefficient estimates.</li>
+      <li>Random assignment makes the experimental condition independent of participants’ pre-existing characteristics, supporting causal comparisons between conditions. Gender was not randomly assigned. Women and men may differ in unobserved characteristics even at the same test score, so the female coefficient describes a conditional gender gap rather than automatically identifying a causal effect of gender.</li>
+    </ol>
+  </details>
 
 </main>
 
